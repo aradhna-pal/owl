@@ -31,7 +31,7 @@ $current_service = "SOCIAL MEDIA STRATEGY";
             <div class="col-xxl-8 col-xl-8 col-lg-8">
                 <div class="service-details-content mb-50">
                     <div class="service-details-main-img img-cover">
-                        <img src="assets/img/bg/social-media-strategy.webp" alt="Social Media Strategy">
+                        <img src="assets/img/bg/strategy.webp" alt="Social Media Strategy">
                     </div>
 
                     <h2 class="chy-heading-1 service-details-title chy-split-in-right chy-split-text">Social Media

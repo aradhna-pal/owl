@@ -139,7 +139,7 @@ include 'header.php';
             <div class="col-lg-6">
                 <div class="projects-details-feature-img">
                     <div class="main-img img-cover">
-                        <img class="chy-zoomout2" src="assets/img/bg/content-creation.webp" alt="">
+                        <img class="chy-zoomout2" src="assets/img/bg/strategy.webp" alt="">
                     </div>
                 </div>
             </div>
@@ -245,7 +245,7 @@ include 'header.php';
             <div class="col-lg-6">
                 <div class="projects-details-feature-img">
                     <div class="main-img img-cover">
-                        <img class="chy-zoomout2" src="assets/img/project/pd-img-2.jpg" alt="">
+                        <img class="chy-zoomout2" src="assets/img/bg/social-media-management.webp" alt="">
                     </div>
                 </div>
             </div>
